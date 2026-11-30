@@ -1419,3 +1419,96 @@ html.js .hero-actions {
     gap: 14px;
   }
 }
+
+/* -----------------------------------------------------------------------------
+   PRODUCTS SWITCHER (one product at a time, chosen with tabs)
+   ----------------------------------------------------------------------------- */
+.products-tabs-wrap {
+  padding-top: 96px;
+}
+
+.products-tabs {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 32px;
+  border-bottom: 1px solid var(--divider);
+}
+
+.product-tab {
+  position: relative;
+  padding: 0 0 14px;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text-muted);
+  transition: color 0.15s ease;
+}
+
+.product-tab::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 2px;
+  background-color: var(--accent);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.3s var(--ease-swiss);
+}
+
+.product-tab:hover {
+  color: var(--text);
+}
+
+.product-tab.active {
+  color: var(--text);
+}
+
+.product-tab.active::after {
+  transform: scaleX(1);
+}
+
+.product-tab:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+.product-tab-num {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text-faint);
+  margin-right: 6px;
+}
+
+.products-switcher .product-panel {
+  padding-top: 56px;
+}
+
+.product-panel[hidden] {
+  display: none;
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .products-tabs-wrap {
+    padding-top: 72px;
+  }
+}
+
+@media (max-width: 768px) {
+  .products-tabs-wrap {
+    padding-top: 56px;
+  }
+
+  .products-tabs {
+    gap: 24px;
+  }
+
+  .product-tab {
+    font-size: 14px;
+    padding-bottom: 12px;
+  }
+
+  .products-switcher .section.product-panel {
+    padding-top: 36px;
+  }
+}

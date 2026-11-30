@@ -82,8 +82,21 @@
       <hr class="divider">
     </div>
 
-    <!-- Product Section: Continuum -->
-    <section class="section product-section" id="continuum">
+    <!-- Products: one product at a time, switched with tabs -->
+    <div class="products-switcher" id="products">
+      <div class="grid-wrap products-tabs-wrap">
+        <div class="products-tabs" role="tablist" aria-label="Products">
+          <button type="button" class="product-tab active" role="tab" id="tab-continuum" aria-controls="continuum" aria-selected="true">
+            <span class="product-tab-num">01</span> Continuum
+          </button>
+          <button type="button" class="product-tab" role="tab" id="tab-klang" aria-controls="klang" aria-selected="false" tabindex="-1">
+            <span class="product-tab-num">02</span> KLANG
+          </button>
+        </div>
+      </div>
+
+    <!-- Product Panel: Continuum -->
+    <section class="section product-section product-panel" id="continuum" role="tabpanel" aria-labelledby="tab-continuum">
       <div class="grid-wrap">
         <div class="col-sidebar reveal-on-scroll">
           <span class="kicker">Product</span>
@@ -182,13 +195,8 @@
       </div>
     </section>
 
-    <!-- Divider -->
-    <div class="grid-wrap">
-      <hr class="divider">
-    </div>
-
-    <!-- Product Section: KLANG (Light-Mode Carousel Showcase) -->
-    <section class="section product-section" id="klang">
+    <!-- Product Panel: KLANG (Light-Mode Carousel Showcase) -->
+    <section class="section product-section product-panel" id="klang" role="tabpanel" aria-labelledby="tab-klang" hidden>
       <div class="grid-wrap">
         <!-- Left Column: Context & Specifications -->
         <div class="col-sidebar reveal-on-scroll">
@@ -294,6 +302,7 @@
         </div>
       </div>
     </section>
+    </div>
 
     <!-- Divider Line 2 -->
     <div class="grid-wrap">

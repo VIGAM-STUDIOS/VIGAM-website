@@ -499,6 +499,7 @@
       sections.forEach(function (sec) {
         var sidebar = sec.querySelector('.col-sidebar');
         var main = sec.querySelector('.col-main');
+        var revealTrigger = sec.closest('.products-switcher') || sec;
 
         if (sidebar) {
           gsap.from(sidebar, {
@@ -508,7 +509,7 @@
             ease: 'power3.out',
             force3D: true,
             scrollTrigger: {
-              trigger: sec,
+              trigger: revealTrigger,
               start: 'top 88%',
               toggleActions: 'play none none none',
               fastScrollEnd: true
@@ -543,7 +544,7 @@
               ease: 'power3.out',
               force3D: true,
               scrollTrigger: {
-                trigger: sec,
+                trigger: revealTrigger,
                 start: 'top 88%',
                 toggleActions: 'play none none none',
                 fastScrollEnd: true
@@ -569,6 +570,67 @@
         });
       }
     }
+  }
+
+  /* -------------------------------------------------------------------------
+     5. PRODUCTS SWITCHER (tabs: one product shown at a time)
+     ------------------------------------------------------------------------- */
+  var switcher = document.querySelector('.products-switcher');
+  if (switcher) {
+    var tabs = Array.prototype.slice.call(switcher.querySelectorAll('.product-tab'));
+    var panels = tabs.map(function (tab) {
+      return document.getElementById(tab.getAttribute('aria-controls'));
+    });
+
+    function selectProduct(index, focusTab) {
+      tabs.forEach(function (tab, i) {
+        var isActive = i === index;
+        tab.classList.toggle('active', isActive);
+        tab.setAttribute('aria-selected', isActive ? 'true' : 'false');
+        tab.tabIndex = isActive ? 0 : -1;
+        if (panels[i]) panels[i].hidden = !isActive;
+      });
+      if (focusTab) tabs[index].focus();
+
+      var panel = panels[index];
+      if (panel && typeof gsap !== 'undefined') {
+        gsap.fromTo(panel.querySelectorAll('.col-sidebar, .col-main'),
+          { opacity: 0, y: 12 },
+          { opacity: 1, y: 0, duration: 0.45, stagger: 0.06, ease: 'power3.out', overwrite: true }
+        );
+      }
+      if (typeof ScrollTrigger !== 'undefined') ScrollTrigger.refresh();
+    }
+
+    tabs.forEach(function (tab, i) {
+      tab.addEventListener('click', function () { selectProduct(i); });
+      tab.addEventListener('keydown', function (e) {
+        var next = null;
+        if (e.key === 'ArrowRight') next = (i + 1) % tabs.length;
+        if (e.key === 'ArrowLeft') next = (i - 1 + tabs.length) % tabs.length;
+        if (e.key === 'Home') next = 0;
+        if (e.key === 'End') next = tabs.length - 1;
+        if (next !== null) {
+          e.preventDefault();
+          selectProduct(next, true);
+        }
+      });
+    });
+
+    // Nav / footer links to #continuum or #klang open that tab and scroll to the section
+    panels.forEach(function (panel, i) {
+      if (!panel || !panel.id) return;
+      document.querySelectorAll('a[href="#' + panel.id + '"]').forEach(function (link) {
+        link.addEventListener('click', function (e) {
+          e.preventDefault();
+          selectProduct(i);
+          switcher.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      });
+    });
+
+    var hashIndex = panels.findIndex(function (p) { return p && '#' + p.id === location.hash; });
+    if (hashIndex > 0) selectProduct(hashIndex);
   }
 
   if (document.readyState === 'loading') {
