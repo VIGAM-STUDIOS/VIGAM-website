@@ -320,13 +320,12 @@
   /* -------------------------------------------------------------------------
      2. LIGHT-MODE KLANG IMAGE CAROUSEL
      ------------------------------------------------------------------------- */
-  var carouselEl = document.getElementById('klang-carousel');
-  if (carouselEl) {
+  document.querySelectorAll('.carousel').forEach(function (carouselEl) {
     var slides = carouselEl.querySelectorAll('.carousel-slide');
     var indicators = carouselEl.querySelectorAll('.indicator-btn');
-    var captionEl = document.getElementById('carousel-caption');
-    var prevBtn = document.getElementById('prev-slide');
-    var nextBtn = document.getElementById('next-slide');
+    var captionEl = carouselEl.querySelector('.carousel-caption');
+    var prevBtn = carouselEl.querySelector('#prev-slide, [data-carousel-prev]');
+    var nextBtn = carouselEl.querySelector('#next-slide, [data-carousel-next]');
     var currentIndex = 0;
 
     function showSlide(index) {
@@ -394,7 +393,7 @@
         }
       }
     }, { passive: true });
-  }
+  });
 
   /* -------------------------------------------------------------------------
      3. EMAIL CLIPBOARD COPY

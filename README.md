@@ -13,7 +13,7 @@ Official website for **VIGAM Labs** — fast, private AI software built to run 1
 
 ## Contact & Socials
 
-- Email: [vigam4ai@gmail.com](mailto:vigam4ai@gmail.com)
+- Email: [founders@vigamai.com](mailto:founders@vigamai.com)
 - LinkedIn: [linkedin.com/company/vigam-labs](https://www.linkedin.com/company/vigam-labs/)
 
 ## Local Preview
