@@ -1,11 +1,12 @@
 {
   "$schema": "https://developers.cloudflare.com/workers/wrangler/config-schema.json",
-  "name": "vigam",
+  "name": "vigam-website",
   "compatibility_date": "2026-11-04",
   "workers_dev": false,
+  // www.vigamai.com has its own DNS record and redirects to the apex, so the
+  // Worker only claims vigamai.com.
   "routes": [
-    { "pattern": "vigamai.com", "custom_domain": true },
-    { "pattern": "www.vigamai.com", "custom_domain": true }
+    { "pattern": "vigamai.com", "custom_domain": true }
   ],
   "observability": {
     "enabled": true
