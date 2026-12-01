@@ -7,8 +7,8 @@
 :root {
   color-scheme: light;
 
-  /* 95% of the canvas is warm matte light-grey */
-  --bg: #EFECE6;
+  /* 95% of the canvas is warm matte light paper (#F6F4EF Signal Paper) */
+  --bg: #F6F4EF;
 
   /* Dark charcoal typography */
   --text: #1C1C1C;
@@ -16,7 +16,7 @@
   --text-faint: #8E8A83;
 
   /* Subtle hairline dividers between all sections */
-  --divider: #DDD9D0;
+  --divider: #E2DFD7;
 
   /* Accent: Used ONLY as a tiny indicator dot or single primary button */
   --accent: #D94E1F;
@@ -113,8 +113,8 @@ button {
    3. HEADER & NAVIGATION (PERFECT BILATERAL SWISS BALANCE)
    ----------------------------------------------------------------------------- */
 .header {
-  padding-top: 20px;
-  padding-bottom: 18px;
+  padding-top: 16px;
+  padding-bottom: 15px;
   background-color: var(--bg);
   border-bottom: 1px solid var(--divider);
 }
@@ -130,15 +130,32 @@ button {
 }
 
 .brand {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
   line-height: 1;
 }
 
-/* Solid industrial brand presence */
+/* Crisp vector V_ terminal mark */
 .brand-logo {
-  height: 36px;
+  height: 34px;
   width: auto;
   display: block;
+}
+
+@keyframes terminalBlink {
+  0%, 58% { opacity: 1; }
+  62%, 90% { opacity: 0.28; }
+  94%, 100% { opacity: 1; }
+}
+
+.logo-cursor-pulse {
+  animation: terminalBlink 2.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logo-cursor-pulse {
+    animation: none;
+  }
 }
 
 /* Right-aligned navigation flush to column 12 */
@@ -152,15 +169,18 @@ button {
 .nav-list {
   display: flex;
   align-items: center;
-  gap: 36px;
+  gap: 28px;
   list-style: none;
   margin: 0;
   padding: 0;
 }
 
 .nav-link {
-  font-size: 15px;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
   font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
   color: var(--text-muted);
   transition: color 0.15s ease;
 }
@@ -726,6 +746,14 @@ html.js .hero-actions {
   color: var(--text-muted);
 }
 
+.footer-tagline {
+  display: block;
+  font-size: 11px;
+  color: var(--text-faint);
+  margin-top: 6px;
+  letter-spacing: 0.02em;
+}
+
 .footer-right {
   grid-column: 7 / span 6;
   display: flex;
@@ -759,8 +787,8 @@ html.js .hero-actions {
   }
 
   .header {
-    padding-top: 18px;
-    padding-bottom: 16px;
+    padding-top: 16px;
+    padding-bottom: 14px;
   }
 
   .brand-logo {
@@ -776,11 +804,11 @@ html.js .hero-actions {
   }
 
   .nav-list {
-    gap: 24px;
+    gap: 20px;
   }
 
   .nav-link {
-    font-size: 14px;
+    font-size: 11px;
   }
 
   .section {
@@ -914,7 +942,7 @@ html.js .hero-actions {
     box-sizing: border-box;
   }
 
-  /* --- 3. CLEAN SINGLE-TIER MOBILE HEADER (LOGO SCRAPPED ON MOBILE) --- */
+  /* --- 3. CLEAN INLINE MOBILE HEADER (V_ MARK + MONO NAV) --- */
   .header {
     padding: 0;
     width: 100%;
@@ -925,25 +953,41 @@ html.js .hero-actions {
   .header-inner {
     display: flex;
     flex-direction: row;
-    padding-left: 0;
-    padding-right: 0;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 16px;
+    padding-right: 16px;
+    gap: 10px;
     width: 100%;
+    box-sizing: border-box;
   }
 
-  /* Scrapped on mobile per design request */
   .col-logo {
-    display: none !important;
-  }
-
-  /* Clean full-width horizontal navigation strip */
-  .col-nav {
-    width: 100%;
+    display: flex;
+    align-items: center;
+    width: auto;
+    padding: 0;
     flex-shrink: 0;
   }
 
+  .brand-logo {
+    height: 20px;
+    width: auto;
+    display: block;
+  }
+
+  /* Compact single-row horizontal navigation strip */
+  .col-nav {
+    width: auto;
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
   .nav-list {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
     width: 100%;
     list-style: none;
     margin: 0;
@@ -954,20 +998,22 @@ html.js .hero-actions {
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 100%;
+    width: auto;
+    flex-shrink: 0;
   }
 
   .nav-link {
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 100%;
+    width: auto;
     min-height: 44px;
-    font-size: 13px;
+    font-size: 10px;
     font-weight: 500;
+    letter-spacing: 0.04em;
     color: var(--text-muted);
     text-align: center;
-    padding: 0 4px;
+    padding: 0 2px;
     box-sizing: border-box;
     text-decoration: none;
     transition: color 0.15s ease;
@@ -1393,21 +1439,31 @@ html.js .hero-actions {
    ============================================================================= */
 @media (max-width: 380px) {
   .grid-wrap {
-    padding-left: 16px;
-    padding-right: 16px;
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .header-inner {
+    padding-left: 14px;
+    padding-right: 14px;
+    gap: 8px;
   }
 
   .col-logo {
-    padding-left: 16px;
-    padding-right: 16px;
+    padding: 0;
   }
 
   .brand-logo {
-    height: 24px;
+    height: 18px;
+  }
+
+  .nav-list {
+    gap: 7px;
   }
 
   .nav-link {
-    font-size: 12px;
+    font-size: 9.2px;
+    letter-spacing: 0.02em;
   }
 
   .hero-headline {
@@ -1424,7 +1480,7 @@ html.js .hero-actions {
    PRODUCTS SWITCHER (one product at a time, chosen with tabs)
    ----------------------------------------------------------------------------- */
 .products-tabs-wrap {
-  padding-top: 96px;
+  padding-top: 36px;
 }
 
 .products-tabs {
@@ -1481,7 +1537,7 @@ html.js .hero-actions {
 }
 
 .products-switcher .product-panel {
-  padding-top: 56px;
+  padding-top: 40px;
 }
 
 .product-panel[hidden] {
@@ -1490,13 +1546,13 @@ html.js .hero-actions {
 
 @media (min-width: 769px) and (max-width: 1024px) {
   .products-tabs-wrap {
-    padding-top: 72px;
+    padding-top: 36px;
   }
 }
 
 @media (max-width: 768px) {
   .products-tabs-wrap {
-    padding-top: 56px;
+    padding-top: 40px;
   }
 
   .products-tabs {
@@ -1509,6 +1565,6 @@ html.js .hero-actions {
   }
 
   .products-switcher .section.product-panel {
-    padding-top: 36px;
+    padding-top: 32px;
   }
 }

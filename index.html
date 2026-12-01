@@ -1,17 +1,21 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>VIGAM Labs — Ethical, Local-First AI</title>
   <script>document.documentElement.classList.add('js');</script>
-  <meta name="description" content="VIGAM Labs builds fast, private AI software that runs entirely on your device. Zero subscriptions, zero cloud usage, zero telemetry.">
+  <meta name="description"
+    content="VIGAM Labs builds fast, private AI software that runs entirely on your device. Zero subscriptions, zero cloud usage, zero telemetry.">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="alternate icon" type="image/png" href="assets/favicon.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 
   <meta property="og:title" content="VIGAM Labs — Ethical AI. Zero subscriptions. 100% on-device.">
@@ -19,6 +23,7 @@
   <meta property="og:image" content="assets/vigam-logo.png">
   <meta property="og:type" content="website">
 </head>
+
 <body>
 
   <!-- Navigation -->
@@ -26,7 +31,11 @@
     <div class="grid-wrap header-inner">
       <div class="col-logo">
         <a href="#" class="brand" aria-label="VIGAM Labs home">
-          <img src="assets/vigam-logo-clean-dark.png" alt="VIGAM Labs" class="brand-logo" width="710" height="395">
+          <svg class="brand-logo" viewBox="14 17 92 82" fill="none" xmlns="http://www.w3.org/2000/svg" role="img"
+            aria-label="VIGAM Labs">
+            <path d="M15 18.75H32.8125L51.5625 70.7812L70.3125 18.75H88.125L60 97.5H43.125L15 18.75Z" fill="#20201E" />
+            <path class="logo-cursor-pulse" d="M75 84.375H105V97.5H75V84.375Z" fill="#D94E1F" />
+          </svg>
         </a>
       </div>
       <nav class="col-nav" aria-label="Primary navigation">
@@ -54,7 +63,8 @@
           </h1>
 
           <p class="hero-lead">
-            We build fast, private AI software that runs entirely on your own hardware. No cloud servers, no recurring fees, and no data leaving your computer.
+            We build fast, private AI software that runs entirely on your own hardware. No cloud servers, no recurring
+            fees, and no data leaving your computer.
           </p>
 
           <div class="hero-actions">
@@ -77,231 +87,233 @@
       </div>
     </section>
 
-    <!-- Divider Line 1 -->
-    <div class="grid-wrap">
-      <hr class="divider">
-    </div>
-
     <!-- Products: one product at a time, switched with tabs -->
     <div class="products-switcher" id="products">
       <div class="grid-wrap products-tabs-wrap">
         <div class="products-tabs" role="tablist" aria-label="Products">
-          <button type="button" class="product-tab active" role="tab" id="tab-continuum" aria-controls="continuum" aria-selected="true">
+          <button type="button" class="product-tab active" role="tab" id="tab-continuum" aria-controls="continuum"
+            aria-selected="true">
             <span class="product-tab-num">01</span> Continuum
           </button>
-          <button type="button" class="product-tab" role="tab" id="tab-klang" aria-controls="klang" aria-selected="false" tabindex="-1">
+          <button type="button" class="product-tab" role="tab" id="tab-klang" aria-controls="klang"
+            aria-selected="false" tabindex="-1">
             <span class="product-tab-num">02</span> KLANG
           </button>
         </div>
       </div>
 
-    <!-- Product Panel: Continuum -->
-    <section class="section product-section product-panel" id="continuum" role="tabpanel" aria-labelledby="tab-continuum">
-      <div class="grid-wrap">
-        <div class="col-sidebar reveal-on-scroll">
-          <span class="kicker">Product</span>
-          <h2 class="section-title">Continuum</h2>
-          <p class="sidebar-text">
-            A novel-writing studio that remembers every character, timeline and fact across your book, and flags the line when something stops adding up.
-          </p>
+      <!-- Product Panel: Continuum -->
+      <section class="section product-section product-panel" id="continuum" role="tabpanel"
+        aria-labelledby="tab-continuum">
+        <div class="grid-wrap">
+          <div class="col-sidebar reveal-on-scroll">
+            <span class="kicker">Product</span>
+            <h2 class="section-title">Continuum</h2>
+            <p class="sidebar-text">
+              A novel-writing studio that remembers every character, timeline and fact across your book, and flags the
+              line when something stops adding up.
+            </p>
 
-          <div class="spec-list">
-            <div class="spec-item">
-              <span class="spec-label">Platforms</span>
-              <span class="spec-value">Windows, macOS and Linux</span>
-            </div>
-            <div class="spec-item">
-              <span class="spec-label">Operation</span>
-              <span class="spec-value">Local-first · AI strictly optional</span>
-            </div>
-            <div class="spec-item">
-              <span class="spec-label">Licensing</span>
-              <span class="spec-value">30 active days free · $49.99 one-time licence (v1.x)</span>
-            </div>
-          </div>
-
-          <div class="sidebar-action">
-            <a href="https://continuum.vigamai.com/" target="_blank" rel="noopener noreferrer" class="text-link-primary">
-              Visit continuum.vigamai.com &rarr;
-            </a>
-          </div>
-        </div>
-
-        <div class="col-main reveal-on-scroll stagger-1">
-          <div class="carousel" id="continuum-carousel" aria-roledescription="carousel" aria-label="Continuum application interface screenshots">
-            <div class="carousel-viewport">
-              <div class="carousel-track">
-                <figure class="carousel-slide active" role="group" aria-roledescription="slide" aria-label="1 of 3: Continuity checks" data-caption="Continuity checks flag the exact line where the story contradicts itself, with the evidence beside it.">
-                  <a href="https://continuum.vigamai.com/" target="_blank" rel="noopener noreferrer" class="image-link" aria-label="Open Continuum product page">
-                    <img
-                      src="assets/continuum-continuity.webp"
-                      alt="Continuum flagging a character who appears in a scene after their recorded death, with the evidence in a hover card"
-                      class="carousel-image"
-                      width="2880"
-                      height="1620"
-                      loading="eager"
-                    >
-                  </a>
-                </figure>
-                <figure class="carousel-slide" role="group" aria-roledescription="slide" aria-label="2 of 3: Canon graph" data-caption="A canon graph of who is linked to whom, chapter by chapter.">
-                  <a href="https://continuum.vigamai.com/" target="_blank" rel="noopener noreferrer" class="image-link" aria-label="Open Continuum product page">
-                    <img
-                      src="assets/continuum-canon-graph.webp"
-                      alt="Continuum canon graph linking characters, places and factions across chapters"
-                      class="carousel-image"
-                      width="2880"
-                      height="1620"
-                      loading="lazy"
-                    >
-                  </a>
-                </figure>
-                <figure class="carousel-slide" role="group" aria-roledescription="slide" aria-label="3 of 3: Zen mode" data-caption="Distraction-free Zen mode on a warm paper page.">
-                  <a href="https://continuum.vigamai.com/" target="_blank" rel="noopener noreferrer" class="image-link" aria-label="Open Continuum product page">
-                    <img
-                      src="assets/continuum-zen-paper.webp"
-                      alt="Continuum distraction-free Zen mode on a paper theme"
-                      class="carousel-image"
-                      width="2880"
-                      height="1620"
-                      loading="lazy"
-                    >
-                  </a>
-                </figure>
+            <div class="spec-list">
+              <div class="spec-item">
+                <span class="spec-label">Platforms</span>
+                <span class="spec-value">Windows, macOS and Linux</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-label">Operation</span>
+                <span class="spec-value">Local-first · AI strictly optional</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-label">Licensing</span>
+                <span class="spec-value">30 active days free · $49.99 one-time licence (v1.x)</span>
               </div>
             </div>
 
-            <div class="carousel-meta">
-              <div class="carousel-caption-wrap">
-                <figcaption class="carousel-caption">
-                  Continuity checks flag the exact line where the story contradicts itself, with the evidence beside it.
-                </figcaption>
-              </div>
+            <div class="sidebar-action">
+              <a href="https://continuum.vigamai.com/" target="_blank" rel="noopener noreferrer"
+                class="text-link-primary">
+                Visit continuum.vigamai.com &rarr;
+              </a>
+            </div>
+          </div>
 
-              <div class="carousel-controls">
-                <div class="carousel-indicators" role="tablist" aria-label="Select slide">
-                  <button type="button" class="indicator-btn active" role="tab" aria-selected="true" aria-label="Slide 1: Continuity checks" data-slide-index="0">01</button>
-                  <button type="button" class="indicator-btn" role="tab" aria-selected="false" aria-label="Slide 2: Canon graph" data-slide-index="1">02</button>
-                  <button type="button" class="indicator-btn" role="tab" aria-selected="false" aria-label="Slide 3: Zen mode" data-slide-index="2">03</button>
-                </div>
-
-                <div class="carousel-arrows">
-                  <button type="button" class="nav-arrow-btn" data-carousel-prev aria-label="Previous screenshot">&larr;</button>
-                  <button type="button" class="nav-arrow-btn" data-carousel-next aria-label="Next screenshot">&rarr;</button>
+          <div class="col-main reveal-on-scroll stagger-1">
+            <div class="carousel" id="continuum-carousel" aria-roledescription="carousel"
+              aria-label="Continuum application interface screenshots">
+              <div class="carousel-viewport">
+                <div class="carousel-track">
+                  <figure class="carousel-slide active" role="group" aria-roledescription="slide"
+                    aria-label="1 of 3: Continuity checks"
+                    data-caption="Continuity checks flag the exact line where the story contradicts itself, with the evidence beside it.">
+                    <a href="https://continuum.vigamai.com/" target="_blank" rel="noopener noreferrer"
+                      class="image-link" aria-label="Open Continuum product page">
+                      <img src="assets/continuum-continuity.webp"
+                        alt="Continuum flagging a character who appears in a scene after their recorded death, with the evidence in a hover card"
+                        class="carousel-image" width="2880" height="1620" loading="eager">
+                    </a>
+                  </figure>
+                  <figure class="carousel-slide" role="group" aria-roledescription="slide"
+                    aria-label="2 of 3: Canon graph"
+                    data-caption="A canon graph of who is linked to whom, chapter by chapter.">
+                    <a href="https://continuum.vigamai.com/" target="_blank" rel="noopener noreferrer"
+                      class="image-link" aria-label="Open Continuum product page">
+                      <img src="assets/continuum-canon-graph.webp"
+                        alt="Continuum canon graph linking characters, places and factions across chapters"
+                        class="carousel-image" width="2880" height="1620" loading="lazy">
+                    </a>
+                  </figure>
+                  <figure class="carousel-slide" role="group" aria-roledescription="slide" aria-label="3 of 3: Zen mode"
+                    data-caption="Distraction-free Zen mode on a warm paper page.">
+                    <a href="https://continuum.vigamai.com/" target="_blank" rel="noopener noreferrer"
+                      class="image-link" aria-label="Open Continuum product page">
+                      <img src="assets/continuum-zen-paper.webp"
+                        alt="Continuum distraction-free Zen mode on a paper theme" class="carousel-image" width="2880"
+                        height="1620" loading="lazy">
+                    </a>
+                  </figure>
                 </div>
               </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
 
-    <!-- Product Panel: KLANG (Light-Mode Carousel Showcase) -->
-    <section class="section product-section product-panel" id="klang" role="tabpanel" aria-labelledby="tab-klang" hidden>
-      <div class="grid-wrap">
-        <!-- Left Column: Context & Specifications -->
-        <div class="col-sidebar reveal-on-scroll">
-          <span class="kicker">Product</span>
-          <h2 class="section-title">KLANG</h2>
-          <p class="sidebar-text">
-            Search your sample library and synthesizer presets by sound description, acoustic properties, or reference audio.
-          </p>
-
-          <div class="spec-list">
-            <div class="spec-item">
-              <span class="spec-label">Platforms</span>
-              <span class="spec-value">Windows and macOS</span>
-            </div>
-            <div class="spec-item">
-              <span class="spec-label">Operation</span>
-              <span class="spec-value">100% offline indexing</span>
-            </div>
-            <div class="spec-item">
-              <span class="spec-label">Licensing</span>
-              <span class="spec-value">Free tier · $24 one-time purchase</span>
-            </div>
-          </div>
-
-          <div class="sidebar-action">
-            <a href="https://klang.vigamai.com/" target="_blank" rel="noopener noreferrer" class="text-link-primary">
-              Visit klang.vigamai.com &rarr;
-            </a>
-          </div>
-        </div>
-
-        <!-- Right Column: Interactive Light-Mode Image Carousel -->
-        <div class="col-main reveal-on-scroll stagger-1">
-          <div class="carousel" id="klang-carousel" aria-roledescription="carousel" aria-label="KLANG application interface screenshots">
-            <div class="carousel-viewport">
-              <div class="carousel-track">
-                <!-- Slide 1: Home / Natural Search -->
-                <figure class="carousel-slide active" role="group" aria-roledescription="slide" aria-label="1 of 3: Search interface" data-caption="Natural sound search across local sample libraries and synthesizer patches.">
-                  <a href="https://klang.vigamai.com/" target="_blank" rel="noopener noreferrer" class="image-link" aria-label="Open KLANG product page">
-                    <img
-                      src="assets/klang-light-search.png"
-                      alt="KLANG desktop interface with natural language acoustic search bar"
-                      class="carousel-image"
-                      width="2880"
-                      height="1800"
-                      loading="eager"
-                    >
-                  </a>
-                </figure>
-
-                <!-- Slide 2: Acoustic Macros & Search Results -->
-                <figure class="carousel-slide" role="group" aria-roledescription="slide" aria-label="2 of 3: Macro filters" data-caption="Acoustic macro filters for dialing in envelope duration, timbre, and transient attack.">
-                  <a href="https://klang.vigamai.com/" target="_blank" rel="noopener noreferrer" class="image-link" aria-label="Open KLANG product page">
-                    <img
-                      src="assets/klang-light-macros.png"
-                      alt="KLANG macro filter panel with rotary dials for length, tone, attack, match threshold and acoustic snare results"
-                      class="carousel-image"
-                      width="2880"
-                      height="1800"
-                      loading="lazy"
-                    >
-                  </a>
-                </figure>
-
-                <!-- Slide 3: Preset Inspection -->
-                <figure class="carousel-slide" role="group" aria-roledescription="slide" aria-label="3 of 3: Preset inspection" data-caption="Synthesizer patch inspection with amplitude envelopes, filter parameters, and direct drag-and-drop to DAW.">
-                  <a href="https://klang.vigamai.com/" target="_blank" rel="noopener noreferrer" class="image-link" aria-label="Open KLANG product page">
-                    <img
-                      src="assets/klang-light-preset.png"
-                      alt="KLANG preset inspection view for Vital patch with amplitude envelope and filter curves"
-                      class="carousel-image"
-                      width="2880"
-                      height="1800"
-                      loading="lazy"
-                    >
-                  </a>
-                </figure>
-              </div>
-            </div>
-
-            <!-- Carousel Metadata & Navigation Bar -->
-            <div class="carousel-meta">
-              <div class="carousel-caption-wrap">
-                <figcaption id="carousel-caption" class="carousel-caption">
-                  Natural sound search across local sample libraries and synthesizer patches.
-                </figcaption>
-              </div>
-
-              <div class="carousel-controls">
-                <div class="carousel-indicators" role="tablist" aria-label="Select slide">
-                  <button type="button" class="indicator-btn active" role="tab" aria-selected="true" aria-label="Slide 1: Search" data-slide-index="0">01</button>
-                  <button type="button" class="indicator-btn" role="tab" aria-selected="false" aria-label="Slide 2: Macros" data-slide-index="1">02</button>
-                  <button type="button" class="indicator-btn" role="tab" aria-selected="false" aria-label="Slide 3: Preset" data-slide-index="2">03</button>
+              <div class="carousel-meta">
+                <div class="carousel-caption-wrap">
+                  <figcaption class="carousel-caption">
+                    Continuity checks flag the exact line where the story contradicts itself, with the evidence beside
+                    it.
+                  </figcaption>
                 </div>
 
-                <div class="carousel-arrows">
-                  <button type="button" id="prev-slide" class="nav-arrow-btn" aria-label="Previous screenshot">&larr;</button>
-                  <button type="button" id="next-slide" class="nav-arrow-btn" aria-label="Next screenshot">&rarr;</button>
+                <div class="carousel-controls">
+                  <div class="carousel-indicators" role="tablist" aria-label="Select slide">
+                    <button type="button" class="indicator-btn active" role="tab" aria-selected="true"
+                      aria-label="Slide 1: Continuity checks" data-slide-index="0">01</button>
+                    <button type="button" class="indicator-btn" role="tab" aria-selected="false"
+                      aria-label="Slide 2: Canon graph" data-slide-index="1">02</button>
+                    <button type="button" class="indicator-btn" role="tab" aria-selected="false"
+                      aria-label="Slide 3: Zen mode" data-slide-index="2">03</button>
+                  </div>
+
+                  <div class="carousel-arrows">
+                    <button type="button" class="nav-arrow-btn" data-carousel-prev
+                      aria-label="Previous screenshot">&larr;</button>
+                    <button type="button" class="nav-arrow-btn" data-carousel-next
+                      aria-label="Next screenshot">&rarr;</button>
+                  </div>
                 </div>
               </div>
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
+
+      <!-- Product Panel: KLANG (Light-Mode Carousel Showcase) -->
+      <section class="section product-section product-panel" id="klang" role="tabpanel" aria-labelledby="tab-klang"
+        hidden>
+        <div class="grid-wrap">
+          <!-- Left Column: Context & Specifications -->
+          <div class="col-sidebar reveal-on-scroll">
+            <span class="kicker">Product</span>
+            <h2 class="section-title">KLANG</h2>
+            <p class="sidebar-text">
+              Search your sample library and synthesizer presets by sound description, acoustic properties, or reference
+              audio.
+            </p>
+
+            <div class="spec-list">
+              <div class="spec-item">
+                <span class="spec-label">Platforms</span>
+                <span class="spec-value">Windows and macOS</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-label">Operation</span>
+                <span class="spec-value">100% offline indexing</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-label">Licensing</span>
+                <span class="spec-value">Free tier · $24 one-time purchase</span>
+              </div>
+            </div>
+
+            <div class="sidebar-action">
+              <a href="https://klang.vigamai.com/" target="_blank" rel="noopener noreferrer" class="text-link-primary">
+                Visit klang.vigamai.com &rarr;
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Light-Mode Image Carousel -->
+          <div class="col-main reveal-on-scroll stagger-1">
+            <div class="carousel" id="klang-carousel" aria-roledescription="carousel"
+              aria-label="KLANG application interface screenshots">
+              <div class="carousel-viewport">
+                <div class="carousel-track">
+                  <!-- Slide 1: Home / Natural Search -->
+                  <figure class="carousel-slide active" role="group" aria-roledescription="slide"
+                    aria-label="1 of 3: Search interface"
+                    data-caption="Natural sound search across local sample libraries and synthesizer patches.">
+                    <a href="https://klang.vigamai.com/" target="_blank" rel="noopener noreferrer" class="image-link"
+                      aria-label="Open KLANG product page">
+                      <img src="assets/klang-light-search.png"
+                        alt="KLANG desktop interface with natural language acoustic search bar" class="carousel-image"
+                        width="2880" height="1800" loading="eager">
+                    </a>
+                  </figure>
+
+                  <!-- Slide 2: Acoustic Macros & Search Results -->
+                  <figure class="carousel-slide" role="group" aria-roledescription="slide"
+                    aria-label="2 of 3: Macro filters"
+                    data-caption="Acoustic macro filters for dialing in envelope duration, timbre, and transient attack.">
+                    <a href="https://klang.vigamai.com/" target="_blank" rel="noopener noreferrer" class="image-link"
+                      aria-label="Open KLANG product page">
+                      <img src="assets/klang-light-macros.png"
+                        alt="KLANG macro filter panel with rotary dials for length, tone, attack, match threshold and acoustic snare results"
+                        class="carousel-image" width="2880" height="1800" loading="lazy">
+                    </a>
+                  </figure>
+
+                  <!-- Slide 3: Preset Inspection -->
+                  <figure class="carousel-slide" role="group" aria-roledescription="slide"
+                    aria-label="3 of 3: Preset inspection"
+                    data-caption="Synthesizer patch inspection with amplitude envelopes, filter parameters, and direct drag-and-drop to DAW.">
+                    <a href="https://klang.vigamai.com/" target="_blank" rel="noopener noreferrer" class="image-link"
+                      aria-label="Open KLANG product page">
+                      <img src="assets/klang-light-preset.png"
+                        alt="KLANG preset inspection view for Vital patch with amplitude envelope and filter curves"
+                        class="carousel-image" width="2880" height="1800" loading="lazy">
+                    </a>
+                  </figure>
+                </div>
+              </div>
+
+              <!-- Carousel Metadata & Navigation Bar -->
+              <div class="carousel-meta">
+                <div class="carousel-caption-wrap">
+                  <figcaption id="carousel-caption" class="carousel-caption">
+                    Natural sound search across local sample libraries and synthesizer patches.
+                  </figcaption>
+                </div>
+
+                <div class="carousel-controls">
+                  <div class="carousel-indicators" role="tablist" aria-label="Select slide">
+                    <button type="button" class="indicator-btn active" role="tab" aria-selected="true"
+                      aria-label="Slide 1: Search" data-slide-index="0">01</button>
+                    <button type="button" class="indicator-btn" role="tab" aria-selected="false"
+                      aria-label="Slide 2: Macros" data-slide-index="1">02</button>
+                    <button type="button" class="indicator-btn" role="tab" aria-selected="false"
+                      aria-label="Slide 3: Preset" data-slide-index="2">03</button>
+                  </div>
+
+                  <div class="carousel-arrows">
+                    <button type="button" id="prev-slide" class="nav-arrow-btn"
+                      aria-label="Previous screenshot">&larr;</button>
+                    <button type="button" id="next-slide" class="nav-arrow-btn"
+                      aria-label="Next screenshot">&rarr;</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
     </div>
 
     <!-- Divider Line 2 -->
@@ -326,7 +338,8 @@
             <article class="principle-item reveal-on-scroll">
               <h3 class="principle-heading">100% Local inference</h3>
               <p class="principle-body">
-                Neural models execute directly on your processor. Your audio files, projects, and queries never touch an external server or remote API.
+                Neural models execute directly on your processor. Your audio files, projects, and queries never touch an
+                external server or remote API.
               </p>
               <div class="principle-metric">
                 <span class="metric-value mono">11 ms</span>
@@ -338,7 +351,8 @@
             <article class="principle-item reveal-on-scroll stagger-1">
               <h3 class="principle-heading">Zero subscriptions</h3>
               <p class="principle-body">
-                Software should be an instrument you own. Pay once for a perpetual license without monthly rent, credit packages, or forced online renewals.
+                Software should be an instrument you own. Pay once for a perpetual license without monthly rent, credit
+                packages, or forced online renewals.
               </p>
               <div class="principle-metric">
                 <span class="metric-value mono">$0 / mo</span>
@@ -350,7 +364,8 @@
             <article class="principle-item reveal-on-scroll stagger-2">
               <h3 class="principle-heading">Zero telemetry</h3>
               <p class="principle-body">
-                No user accounts, no background analytics daemons, and complete functionality inside completely air-gapped workstations.
+                No user accounts, no background analytics daemons, and complete functionality inside completely
+                air-gapped workstations.
               </p>
               <div class="principle-metric">
                 <span class="metric-value mono">0 B / s</span>
@@ -377,7 +392,9 @@
 
         <div class="col-main reveal-on-scroll stagger-1">
           <p class="about-lead">
-            VIGAM Labs was founded by Shivam Thakur and Vignesh A. Palan &mdash; two AI engineers based at Manipal Institute of Technology (M.Tech AI &amp; Decision Science &rsquo;26), building fast, local-first software tools we want to use every day.
+            VIGAM Labs was founded by Shivam Thakur and Vignesh A. Palan &mdash; two AI engineers based at Manipal
+            Institute of Technology (M.Tech AI &amp; Decision Science &rsquo;26), building fast, local-first software
+            tools we want to use every day.
           </p>
 
           <div class="team-list">
@@ -387,9 +404,12 @@
                 <span class="member-role">Co-founder &middot; AI Systems</span>
               </div>
               <div class="member-links">
-                <a href="https://shivam-thakur-portfolio.vercel.app/" target="_blank" rel="noopener noreferrer" class="link-item">Portfolio &rarr;</a>
-                <a href="https://github.com/MavihsLH" target="_blank" rel="noopener noreferrer" class="link-item">GitHub &rarr;</a>
-                <a href="https://www.linkedin.com/in/shivam-thakur-swe/" target="_blank" rel="noopener noreferrer" class="link-item">LinkedIn &rarr;</a>
+                <a href="https://shivam-thakur-portfolio.vercel.app/" target="_blank" rel="noopener noreferrer"
+                  class="link-item">Portfolio &rarr;</a>
+                <a href="https://github.com/MavihsLH" target="_blank" rel="noopener noreferrer" class="link-item">GitHub
+                  &rarr;</a>
+                <a href="https://www.linkedin.com/in/shivam-thakur-swe/" target="_blank" rel="noopener noreferrer"
+                  class="link-item">LinkedIn &rarr;</a>
               </div>
             </div>
 
@@ -399,8 +419,10 @@
                 <span class="member-role">Co-founder &middot; AI Systems</span>
               </div>
               <div class="member-links">
-                <a href="https://github.com/Vigneshpalan" target="_blank" rel="noopener noreferrer" class="link-item">GitHub &rarr;</a>
-                <a href="https://www.linkedin.com/in/vignesh-palan-692251246/" target="_blank" rel="noopener noreferrer" class="link-item">LinkedIn &rarr;</a>
+                <a href="https://github.com/Vigneshpalan" target="_blank" rel="noopener noreferrer"
+                  class="link-item">GitHub &rarr;</a>
+                <a href="https://www.linkedin.com/in/vignesh-palan-692251246/" target="_blank" rel="noopener noreferrer"
+                  class="link-item">LinkedIn &rarr;</a>
               </div>
             </div>
           </div>
@@ -420,7 +442,8 @@
           <span class="kicker">Direct</span>
           <h2 class="section-title">Contact</h2>
           <p class="sidebar-text">
-            If you have questions about Continuum or KLANG, feedback on our work, or want to discuss local-first software, write to us directly.
+            If you have questions about Continuum or KLANG, feedback on our work, or want to discuss local-first
+            software, write to us directly.
           </p>
         </div>
 
@@ -439,7 +462,8 @@
             <div class="contact-channel">
               <span class="channel-label">LinkedIn</span>
               <div class="channel-detail">
-                <a href="https://www.linkedin.com/company/vigam-labs/" target="_blank" rel="noopener noreferrer" class="channel-address">
+                <a href="https://www.linkedin.com/company/vigam-labs/" target="_blank" rel="noopener noreferrer"
+                  class="channel-address">
                   linkedin.com/company/vigam-labs &rarr;
                 </a>
               </div>
@@ -462,9 +486,11 @@
         <span>&copy; 2026 VIGAM Labs. Fast, local-first AI software.</span>
       </div>
       <div class="footer-right">
-        <a href="https://continuum.vigamai.com/" target="_blank" rel="noopener noreferrer" class="footer-link">Continuum</a>
+        <a href="https://continuum.vigamai.com/" target="_blank" rel="noopener noreferrer"
+          class="footer-link">Continuum</a>
         <a href="https://klang.vigamai.com/" target="_blank" rel="noopener noreferrer" class="footer-link">KLANG</a>
-        <a href="https://www.linkedin.com/company/vigam-labs/" target="_blank" rel="noopener noreferrer" class="footer-link">LinkedIn</a>
+        <a href="https://www.linkedin.com/company/vigam-labs/" target="_blank" rel="noopener noreferrer"
+          class="footer-link">LinkedIn</a>
         <a href="mailto:founders@vigamai.com" class="footer-link">founders@vigamai.com</a>
       </div>
     </div>
@@ -475,4 +501,5 @@
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
   <script src="js/main.js"></script>
 </body>
+
 </html>
